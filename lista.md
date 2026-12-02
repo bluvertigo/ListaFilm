@@ -140,7 +140,7 @@ I numeri rimandano alla lista principale.
 - [ ] 6. *Il vedovo (1959) — umorismo nero di Risi.* 💾
 - [ ] 7. La famiglia (1987) — affresco corale di Scola. 💾
 - [ ] 8. Detenuto in attesa di giudizio (1971) — critica istituzionale. 💾
-- [ ] 9. L'appartamento (1960) — commedia americana agrodolce.
+- [ ] 9. L'appartamento (1960) — commedia americana agrodolce. 💾
 - [ ] 10. Arrivano i bersaglieri (1980) — cinema storico risorgimentale.
 
 ## Aggiornamenti
